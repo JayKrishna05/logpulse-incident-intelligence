@@ -1,0 +1,29 @@
+# Secrets & environment files (NEVER commit API keys)
+groq keys.txt
+.env
+.env.*
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Generated runtime artifacts (reproduced via run_milestone1.py & run_milestone2.py)
+outputs/*.db
+outputs/*.parquet
+outputs/m2_anomalies.json
+outputs/m2_evaluation.json
+outputs/m2_summary.json
+outputs/day1_insights.json
+outputs/day2_incidents.json
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db

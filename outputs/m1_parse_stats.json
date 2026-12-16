@@ -1,0 +1,132 @@
+{
+  "total_parsed_rows": 76745,
+  "total_skipped_lines": 1,
+  "unique_services": [
+    "apache-httpd",
+    "nova-api",
+    "nova-compute",
+    "nova-scheduler",
+    "openssh-sshd"
+  ],
+  "unique_templates": 80,
+  "timeline_anchor": "2026-12-01 00:00:00",
+  "per_source_type": {
+    "infra_cloud": {
+      "parsed_rows": 72745,
+      "skipped_lines": 1,
+      "files": 3,
+      "raw_start": "2017-05-14 19:39:01.445000",
+      "raw_end": "2017-05-16 06:25:02.870000",
+      "aligned_start": "2026-12-01 00:00:00",
+      "aligned_end": "2026-12-02 10:46:01.425000",
+      "services": [
+        "nova-api",
+        "nova-compute",
+        "nova-scheduler"
+      ],
+      "levels": {
+        "INFO": 71559,
+        "WARN": 1161,
+        "ERROR": 24,
+        "CRITICAL": 1
+      },
+      "unique_templates": 51
+    },
+    "auth_security": {
+      "parsed_rows": 2000,
+      "skipped_lines": 0,
+      "files": 1,
+      "raw_start": "2026-12-10 06:55:46",
+      "raw_end": "2026-12-10 11:04:45",
+      "aligned_start": "2026-12-01 00:00:00",
+      "aligned_end": "2026-12-01 04:08:59",
+      "services": [
+        "openssh-sshd"
+      ],
+      "levels": {
+        "ERROR": 1304,
+        "INFO": 566,
+        "CRITICAL": 86,
+        "WARN": 44
+      },
+      "unique_templates": 23
+    },
+    "web_app": {
+      "parsed_rows": 2000,
+      "skipped_lines": 0,
+      "files": 1,
+      "raw_start": "2005-12-04 04:47:44",
+      "raw_end": "2005-12-05 19:15:57",
+      "aligned_start": "2026-12-01 00:00:00",
+      "aligned_end": "2026-12-02 14:28:13",
+      "services": [
+        "apache-httpd"
+      ],
+      "levels": {
+        "INFO": 1405,
+        "ERROR": 595
+      },
+      "unique_templates": 6
+    }
+  },
+  "files": [
+    {
+      "file": "Apache_2k.log",
+      "source_type": "web_app",
+      "run_type": "normal",
+      "non_blank_lines": 2000,
+      "blank_lines": 0,
+      "parsed_rows": 2000,
+      "skipped_lines": 0,
+      "skipped_examples": [],
+      "classified_by": "filename"
+    },
+    {
+      "file": "OpenSSH_2k.log",
+      "source_type": "auth_security",
+      "run_type": "normal",
+      "non_blank_lines": 2000,
+      "blank_lines": 0,
+      "parsed_rows": 2000,
+      "skipped_lines": 0,
+      "skipped_examples": [],
+      "classified_by": "filename"
+    },
+    {
+      "file": "OpenStack_2k.log",
+      "source_type": "infra_cloud",
+      "run_type": "normal",
+      "non_blank_lines": 2000,
+      "blank_lines": 0,
+      "parsed_rows": 2000,
+      "skipped_lines": 0,
+      "skipped_examples": [],
+      "classified_by": "filename"
+    },
+    {
+      "file": "openstack_abnormal.log",
+      "source_type": "infra_cloud",
+      "run_type": "abnormal",
+      "non_blank_lines": 18434,
+      "blank_lines": 0,
+      "parsed_rows": 18434,
+      "skipped_lines": 0,
+      "skipped_examples": [],
+      "classified_by": "filename"
+    },
+    {
+      "file": "openstack_normal1.log",
+      "source_type": "infra_cloud",
+      "run_type": "normal",
+      "non_blank_lines": 52312,
+      "blank_lines": 0,
+      "parsed_rows": 52311,
+      "skipped_lines": 1,
+      "skipped_examples": [
+        "nova-compute.log.1.2017-05-16_13:55:31 2017-05-16 03:19:45.356 2931 ERROR oslo_service.periodic_task"
+      ],
+      "classified_by": "filename"
+    }
+  ],
+  "elapsed_sec": 45.57
+}

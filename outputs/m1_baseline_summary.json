@@ -1,0 +1,1037 @@
+{
+  "generated_at": "2026-12-08T05:29:16.470964+00:00",
+  "window": "1min",
+  "notes": "per_minute stats include zero-volume minutes inside each group's active span; error_rate stats use only minutes with log_volume > 0; latency stats use rows with latency_ms > 0.",
+  "event_definitions": {
+    "is_error": "level in [ERROR, CRITICAL]",
+    "is_warn": "level == WARN",
+    "is_auth_failure": "failed password|invalid user|break-in|authentication failure|unauthorized",
+    "is_timeout_or_restart": "timeout|timed out|restart|terminated|failed|exception|refused|unreachable|error state",
+    "is_http_5xx": "status_code >= 500",
+    "is_slow_request": "latency_ms > 500"
+  },
+  "by_source_type": {
+    "infra_cloud": {
+      "total_logs": 72745,
+      "window_minutes": 525,
+      "active_minutes": 525,
+      "time_span_aligned": [
+        "2026-12-01 00:00:00",
+        "2026-12-02 10:46:01.425000"
+      ],
+      "totals": {
+        "error_count": 25,
+        "warn_count": 1161,
+        "auth_failure_count": 0,
+        "timeout_restart_count": 779,
+        "http_5xx": 1,
+        "slow_request_count": 481
+      },
+      "overall_error_rate": 0.000344,
+      "level_counts": {
+        "INFO": 71559,
+        "WARN": 1161,
+        "ERROR": 24,
+        "CRITICAL": 1
+      },
+      "per_minute": {
+        "log_volume": {
+          "mean": 138.5619,
+          "std": 26.067,
+          "p50": 136.0,
+          "p95": 153.8,
+          "p99": 272.0,
+          "max": 322.0
+        },
+        "error_count": {
+          "mean": 0.0476,
+          "std": 1.0065,
+          "p50": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 23.0
+        },
+        "warn_count": {
+          "mean": 2.2114,
+          "std": 0.9832,
+          "p50": 2.0,
+          "p95": 4.0,
+          "p99": 4.76,
+          "max": 8.0
+        },
+        "auth_failure_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "timeout_restart_count": {
+          "mean": 1.4838,
+          "std": 0.5906,
+          "p50": 1.0,
+          "p95": 2.0,
+          "p99": 4.0,
+          "max": 4.0
+        },
+        "error_rate": {
+          "mean": 0.0009,
+          "std": 0.0159,
+          "p50": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.3333
+        }
+      },
+      "latency_ms": {
+        "requests_with_latency": 37057,
+        "mean": 233.1681,
+        "std": 102.0372,
+        "p50": 259.0849,
+        "p95": 379.1815,
+        "p99": 510.3487,
+        "max": 943.8629
+      },
+      "run_types": {
+        "abnormal": {
+          "total_logs": 18434,
+          "window_minutes": 138,
+          "active_minutes": 138,
+          "time_span_aligned": [
+            "2026-12-01 00:00:00",
+            "2026-12-01 02:17:24.086000"
+          ],
+          "totals": {
+            "error_count": 0,
+            "warn_count": 275,
+            "auth_failure_count": 0,
+            "timeout_restart_count": 197,
+            "http_5xx": 0,
+            "slow_request_count": 121
+          },
+          "overall_error_rate": 0.0,
+          "level_counts": {
+            "INFO": 18159,
+            "WARN": 275
+          },
+          "per_minute": {
+            "log_volume": {
+              "mean": 133.5797,
+              "std": 12.7841,
+              "p50": 135.0,
+              "p95": 147.15,
+              "p99": 152.0,
+              "max": 153.0
+            },
+            "error_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "warn_count": {
+              "mean": 1.9928,
+              "std": 0.8555,
+              "p50": 2.0,
+              "p95": 3.0,
+              "p99": 4.0,
+              "max": 4.0
+            },
+            "auth_failure_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "timeout_restart_count": {
+              "mean": 1.4275,
+              "std": 0.5232,
+              "p50": 1.0,
+              "p95": 2.0,
+              "p99": 2.0,
+              "max": 3.0
+            },
+            "error_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            }
+          },
+          "latency_ms": {
+            "requests_with_latency": 9416,
+            "mean": 234.0146,
+            "std": 101.0242,
+            "p50": 259.4349,
+            "p95": 377.1171,
+            "p99": 509.2079,
+            "max": 943.8629
+          }
+        },
+        "normal": {
+          "total_logs": 54311,
+          "window_minutes": 387,
+          "active_minutes": 387,
+          "time_span_aligned": [
+            "2026-12-02 04:20:58.563000",
+            "2026-12-02 10:46:01.425000"
+          ],
+          "totals": {
+            "error_count": 25,
+            "warn_count": 886,
+            "auth_failure_count": 0,
+            "timeout_restart_count": 582,
+            "http_5xx": 1,
+            "slow_request_count": 360
+          },
+          "overall_error_rate": 0.00046,
+          "level_counts": {
+            "INFO": 53400,
+            "WARN": 886,
+            "ERROR": 24,
+            "CRITICAL": 1
+          },
+          "per_minute": {
+            "log_volume": {
+              "mean": 140.3385,
+              "std": 29.1805,
+              "p50": 136.0,
+              "p95": 157.4,
+              "p99": 277.68,
+              "max": 322.0
+            },
+            "error_count": {
+              "mean": 0.0646,
+              "std": 1.1718,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 23.0
+            },
+            "warn_count": {
+              "mean": 2.2894,
+              "std": 1.0136,
+              "p50": 2.0,
+              "p95": 4.0,
+              "p99": 5.14,
+              "max": 8.0
+            },
+            "auth_failure_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "timeout_restart_count": {
+              "mean": 1.5039,
+              "std": 0.6116,
+              "p50": 1.0,
+              "p95": 2.0,
+              "p99": 4.0,
+              "max": 4.0
+            },
+            "error_rate": {
+              "mean": 0.0012,
+              "std": 0.0185,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.3333
+            }
+          },
+          "latency_ms": {
+            "requests_with_latency": 27641,
+            "mean": 232.8797,
+            "std": 102.3784,
+            "p50": 258.966,
+            "p95": 379.9181,
+            "p99": 510.7357,
+            "max": 878.8772
+          }
+        }
+      },
+      "services": {
+        "nova-api": {
+          "total_logs": 38607,
+          "window_minutes": 525,
+          "active_minutes": 525,
+          "time_span_aligned": [
+            "2026-12-01 00:00:00",
+            "2026-12-02 10:46:01.425000"
+          ],
+          "totals": {
+            "error_count": 2,
+            "warn_count": 1,
+            "auth_failure_count": 0,
+            "timeout_restart_count": 774,
+            "http_5xx": 1,
+            "slow_request_count": 481
+          },
+          "overall_error_rate": 5.2e-05,
+          "level_counts": {
+            "INFO": 38604,
+            "ERROR": 1,
+            "WARN": 1,
+            "CRITICAL": 1
+          },
+          "per_minute": {
+            "log_volume": {
+              "mean": 73.5371,
+              "std": 14.5059,
+              "p50": 72.0,
+              "p95": 86.0,
+              "p99": 144.0,
+              "max": 174.0
+            },
+            "error_count": {
+              "mean": 0.0038,
+              "std": 0.0872,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 2.0
+            },
+            "warn_count": {
+              "mean": 0.0019,
+              "std": 0.0436,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 1.0
+            },
+            "auth_failure_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "timeout_restart_count": {
+              "mean": 1.4743,
+              "std": 0.5739,
+              "p50": 1.0,
+              "p95": 2.0,
+              "p99": 3.76,
+              "max": 4.0
+            },
+            "error_rate": {
+              "mean": 0.0006,
+              "std": 0.0145,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.3333
+            }
+          },
+          "latency_ms": {
+            "requests_with_latency": 37057,
+            "mean": 233.1681,
+            "std": 102.0372,
+            "p50": 259.0849,
+            "p95": 379.1815,
+            "p99": 510.3487,
+            "max": 943.8629
+          }
+        },
+        "nova-compute": {
+          "total_logs": 33875,
+          "window_minutes": 523,
+          "active_minutes": 523,
+          "time_span_aligned": [
+            "2026-12-01 00:00:00.562000",
+            "2026-12-02 10:45:59.803000"
+          ],
+          "totals": {
+            "error_count": 23,
+            "warn_count": 1160,
+            "auth_failure_count": 0,
+            "timeout_restart_count": 5,
+            "http_5xx": 0,
+            "slow_request_count": 0
+          },
+          "overall_error_rate": 0.000679,
+          "level_counts": {
+            "INFO": 32692,
+            "WARN": 1160,
+            "ERROR": 23
+          },
+          "per_minute": {
+            "log_volume": {
+              "mean": 64.7706,
+              "std": 11.9573,
+              "p50": 63.0,
+              "p95": 72.0,
+              "p99": 130.0,
+              "max": 146.0
+            },
+            "error_count": {
+              "mean": 0.044,
+              "std": 1.0048,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 23.0
+            },
+            "warn_count": {
+              "mean": 2.218,
+              "std": 0.9789,
+              "p50": 2.0,
+              "p95": 4.0,
+              "p99": 4.78,
+              "max": 8.0
+            },
+            "auth_failure_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "timeout_restart_count": {
+              "mean": 0.0096,
+              "std": 0.1153,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 2.0
+            },
+            "error_rate": {
+              "mean": 0.0005,
+              "std": 0.0114,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.2614
+            }
+          },
+          "latency_ms": null
+        },
+        "nova-scheduler": {
+          "total_logs": 263,
+          "window_minutes": 521,
+          "active_minutes": 256,
+          "time_span_aligned": [
+            "2026-12-01 00:01:48.683000",
+            "2026-12-02 10:45:01.710000"
+          ],
+          "totals": {
+            "error_count": 0,
+            "warn_count": 0,
+            "auth_failure_count": 0,
+            "timeout_restart_count": 0,
+            "http_5xx": 0,
+            "slow_request_count": 0
+          },
+          "overall_error_rate": 0.0,
+          "level_counts": {
+            "INFO": 263
+          },
+          "per_minute": {
+            "log_volume": {
+              "mean": 0.5048,
+              "std": 0.5262,
+              "p50": 0.0,
+              "p95": 1.0,
+              "p99": 2.0,
+              "max": 2.0
+            },
+            "error_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "warn_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "auth_failure_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "timeout_restart_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "error_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            }
+          },
+          "latency_ms": null
+        }
+      },
+      "top_error_templates": [
+        {
+          "template_id": "T0064",
+          "template": "File <*> line <NUM>, in <*>",
+          "count": 8,
+          "share_of_errors": 0.32
+        },
+        {
+          "template_id": "T0062",
+          "template": "Error during ComputeManager._run_image_cache_manager_pass",
+          "count": 1,
+          "share_of_errors": 0.04
+        },
+        {
+          "template_id": "T0063",
+          "template": "Traceback (most recent call last):",
+          "count": 1,
+          "share_of_errors": 0.04
+        },
+        {
+          "template_id": "T0065",
+          "template": "task(self, context)",
+          "count": 1,
+          "share_of_errors": 0.04
+        },
+        {
+          "template_id": "T0066",
+          "template": "self.driver.manage_image_cache(context, filtered_instances)",
+          "count": 1,
+          "share_of_errors": 0.04
+        }
+      ]
+    },
+    "auth_security": {
+      "total_logs": 2000,
+      "window_minutes": 249,
+      "active_minutes": 64,
+      "time_span_aligned": [
+        "2026-12-01 00:00:00",
+        "2026-12-01 04:08:59"
+      ],
+      "totals": {
+        "error_count": 1390,
+        "warn_count": 44,
+        "auth_failure_count": 1342,
+        "timeout_restart_count": 612,
+        "http_5xx": 0,
+        "slow_request_count": 0
+      },
+      "overall_error_rate": 0.695,
+      "level_counts": {
+        "ERROR": 1304,
+        "INFO": 566,
+        "CRITICAL": 86,
+        "WARN": 44
+      },
+      "per_minute": {
+        "log_volume": {
+          "mean": 8.0321,
+          "std": 23.0952,
+          "p50": 0.0,
+          "p95": 75.2,
+          "p99": 100.68,
+          "max": 140.0
+        },
+        "error_count": {
+          "mean": 5.5823,
+          "std": 16.5219,
+          "p50": 0.0,
+          "p95": 52.2,
+          "p99": 67.12,
+          "max": 108.0
+        },
+        "warn_count": {
+          "mean": 0.1767,
+          "std": 0.6086,
+          "p50": 0.0,
+          "p95": 1.0,
+          "p99": 2.0,
+          "max": 6.0
+        },
+        "auth_failure_count": {
+          "mean": 5.3896,
+          "std": 15.6063,
+          "p50": 0.0,
+          "p95": 52.2,
+          "p99": 67.12,
+          "max": 94.0
+        },
+        "timeout_restart_count": {
+          "mean": 2.4578,
+          "std": 7.149,
+          "p50": 0.0,
+          "p95": 23.0,
+          "p99": 30.0,
+          "max": 39.0
+        },
+        "error_rate": {
+          "mean": 0.5705,
+          "std": 0.2706,
+          "p50": 0.6667,
+          "p95": 0.8245,
+          "p99": 0.9019,
+          "max": 1.0
+        }
+      },
+      "latency_ms": null,
+      "run_types": {
+        "normal": {
+          "total_logs": 2000,
+          "window_minutes": 249,
+          "active_minutes": 64,
+          "time_span_aligned": [
+            "2026-12-01 00:00:00",
+            "2026-12-01 04:08:59"
+          ],
+          "totals": {
+            "error_count": 1390,
+            "warn_count": 44,
+            "auth_failure_count": 1342,
+            "timeout_restart_count": 612,
+            "http_5xx": 0,
+            "slow_request_count": 0
+          },
+          "overall_error_rate": 0.695,
+          "level_counts": {
+            "ERROR": 1304,
+            "INFO": 566,
+            "CRITICAL": 86,
+            "WARN": 44
+          },
+          "per_minute": {
+            "log_volume": {
+              "mean": 8.0321,
+              "std": 23.0952,
+              "p50": 0.0,
+              "p95": 75.2,
+              "p99": 100.68,
+              "max": 140.0
+            },
+            "error_count": {
+              "mean": 5.5823,
+              "std": 16.5219,
+              "p50": 0.0,
+              "p95": 52.2,
+              "p99": 67.12,
+              "max": 108.0
+            },
+            "warn_count": {
+              "mean": 0.1767,
+              "std": 0.6086,
+              "p50": 0.0,
+              "p95": 1.0,
+              "p99": 2.0,
+              "max": 6.0
+            },
+            "auth_failure_count": {
+              "mean": 5.3896,
+              "std": 15.6063,
+              "p50": 0.0,
+              "p95": 52.2,
+              "p99": 67.12,
+              "max": 94.0
+            },
+            "timeout_restart_count": {
+              "mean": 2.4578,
+              "std": 7.149,
+              "p50": 0.0,
+              "p95": 23.0,
+              "p99": 30.0,
+              "max": 39.0
+            },
+            "error_rate": {
+              "mean": 0.5705,
+              "std": 0.2706,
+              "p50": 0.6667,
+              "p95": 0.8245,
+              "p99": 0.9019,
+              "max": 1.0
+            }
+          },
+          "latency_ms": null
+        }
+      },
+      "services": {
+        "openssh-sshd": {
+          "total_logs": 2000,
+          "window_minutes": 249,
+          "active_minutes": 64,
+          "time_span_aligned": [
+            "2026-12-01 00:00:00",
+            "2026-12-01 04:08:59"
+          ],
+          "totals": {
+            "error_count": 1390,
+            "warn_count": 44,
+            "auth_failure_count": 1342,
+            "timeout_restart_count": 612,
+            "http_5xx": 0,
+            "slow_request_count": 0
+          },
+          "overall_error_rate": 0.695,
+          "level_counts": {
+            "ERROR": 1304,
+            "INFO": 566,
+            "CRITICAL": 86,
+            "WARN": 44
+          },
+          "per_minute": {
+            "log_volume": {
+              "mean": 8.0321,
+              "std": 23.0952,
+              "p50": 0.0,
+              "p95": 75.2,
+              "p99": 100.68,
+              "max": 140.0
+            },
+            "error_count": {
+              "mean": 5.5823,
+              "std": 16.5219,
+              "p50": 0.0,
+              "p95": 52.2,
+              "p99": 67.12,
+              "max": 108.0
+            },
+            "warn_count": {
+              "mean": 0.1767,
+              "std": 0.6086,
+              "p50": 0.0,
+              "p95": 1.0,
+              "p99": 2.0,
+              "max": 6.0
+            },
+            "auth_failure_count": {
+              "mean": 5.3896,
+              "std": 15.6063,
+              "p50": 0.0,
+              "p95": 52.2,
+              "p99": 67.12,
+              "max": 94.0
+            },
+            "timeout_restart_count": {
+              "mean": 2.4578,
+              "std": 7.149,
+              "p50": 0.0,
+              "p95": 23.0,
+              "p99": 30.0,
+              "max": 39.0
+            },
+            "error_rate": {
+              "mean": 0.5705,
+              "std": 0.2706,
+              "p50": 0.6667,
+              "p95": 0.8245,
+              "p99": 0.9019,
+              "max": 1.0
+            }
+          },
+          "latency_ms": null
+        }
+      },
+      "top_error_templates": [
+        {
+          "template_id": "T0015",
+          "template": "pam_unix(sshd:auth): authentication failure; logname= uid=<NUM> euid=<NUM> tty=ssh ruser= <*> <*>",
+          "count": 384,
+          "share_of_errors": 0.2763
+        },
+        {
+          "template_id": "T0016",
+          "template": "Failed password for <*> from <IP> port <NUM> ssh2",
+          "count": 383,
+          "share_of_errors": 0.2755
+        },
+        {
+          "template_id": "T0012",
+          "template": "Failed <*> for invalid user <*> from <IP> port <NUM> ssh2",
+          "count": 139,
+          "share_of_errors": 0.1
+        },
+        {
+          "template_id": "T0009",
+          "template": "input_userauth_request: invalid user <*> [preauth]",
+          "count": 113,
+          "share_of_errors": 0.0813
+        },
+        {
+          "template_id": "T0008",
+          "template": "Invalid user <*> from <IP>",
+          "count": 113,
+          "share_of_errors": 0.0813
+        }
+      ]
+    },
+    "web_app": {
+      "total_logs": 2000,
+      "window_minutes": 2309,
+      "active_minutes": 299,
+      "time_span_aligned": [
+        "2026-12-01 00:00:00",
+        "2026-12-02 14:28:13"
+      ],
+      "totals": {
+        "error_count": 595,
+        "warn_count": 0,
+        "auth_failure_count": 0,
+        "timeout_restart_count": 539,
+        "http_5xx": 595,
+        "slow_request_count": 0
+      },
+      "overall_error_rate": 0.2975,
+      "level_counts": {
+        "INFO": 1405,
+        "ERROR": 595
+      },
+      "per_minute": {
+        "log_volume": {
+          "mean": 0.8662,
+          "std": 2.9289,
+          "p50": 0.0,
+          "p95": 7.6,
+          "p99": 15.0,
+          "max": 21.0
+        },
+        "error_count": {
+          "mean": 0.2577,
+          "std": 0.998,
+          "p50": 0.0,
+          "p95": 2.0,
+          "p99": 5.0,
+          "max": 11.0
+        },
+        "warn_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "auth_failure_count": {
+          "mean": 0.0,
+          "std": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "p99": 0.0,
+          "max": 0.0
+        },
+        "timeout_restart_count": {
+          "mean": 0.2334,
+          "std": 0.9107,
+          "p50": 0.0,
+          "p95": 2.0,
+          "p99": 5.0,
+          "max": 7.0
+        },
+        "error_rate": {
+          "mean": 0.2701,
+          "std": 0.2548,
+          "p50": 0.3333,
+          "p95": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        }
+      },
+      "latency_ms": null,
+      "run_types": {
+        "normal": {
+          "total_logs": 2000,
+          "window_minutes": 2309,
+          "active_minutes": 299,
+          "time_span_aligned": [
+            "2026-12-01 00:00:00",
+            "2026-12-02 14:28:13"
+          ],
+          "totals": {
+            "error_count": 595,
+            "warn_count": 0,
+            "auth_failure_count": 0,
+            "timeout_restart_count": 539,
+            "http_5xx": 595,
+            "slow_request_count": 0
+          },
+          "overall_error_rate": 0.2975,
+          "level_counts": {
+            "INFO": 1405,
+            "ERROR": 595
+          },
+          "per_minute": {
+            "log_volume": {
+              "mean": 0.8662,
+              "std": 2.9289,
+              "p50": 0.0,
+              "p95": 7.6,
+              "p99": 15.0,
+              "max": 21.0
+            },
+            "error_count": {
+              "mean": 0.2577,
+              "std": 0.998,
+              "p50": 0.0,
+              "p95": 2.0,
+              "p99": 5.0,
+              "max": 11.0
+            },
+            "warn_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "auth_failure_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "timeout_restart_count": {
+              "mean": 0.2334,
+              "std": 0.9107,
+              "p50": 0.0,
+              "p95": 2.0,
+              "p99": 5.0,
+              "max": 7.0
+            },
+            "error_rate": {
+              "mean": 0.2701,
+              "std": 0.2548,
+              "p50": 0.3333,
+              "p95": 1.0,
+              "p99": 1.0,
+              "max": 1.0
+            }
+          },
+          "latency_ms": null
+        }
+      },
+      "services": {
+        "apache-httpd": {
+          "total_logs": 2000,
+          "window_minutes": 2309,
+          "active_minutes": 299,
+          "time_span_aligned": [
+            "2026-12-01 00:00:00",
+            "2026-12-02 14:28:13"
+          ],
+          "totals": {
+            "error_count": 595,
+            "warn_count": 0,
+            "auth_failure_count": 0,
+            "timeout_restart_count": 539,
+            "http_5xx": 595,
+            "slow_request_count": 0
+          },
+          "overall_error_rate": 0.2975,
+          "level_counts": {
+            "INFO": 1405,
+            "ERROR": 595
+          },
+          "per_minute": {
+            "log_volume": {
+              "mean": 0.8662,
+              "std": 2.9289,
+              "p50": 0.0,
+              "p95": 7.6,
+              "p99": 15.0,
+              "max": 21.0
+            },
+            "error_count": {
+              "mean": 0.2577,
+              "std": 0.998,
+              "p50": 0.0,
+              "p95": 2.0,
+              "p99": 5.0,
+              "max": 11.0
+            },
+            "warn_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "auth_failure_count": {
+              "mean": 0.0,
+              "std": 0.0,
+              "p50": 0.0,
+              "p95": 0.0,
+              "p99": 0.0,
+              "max": 0.0
+            },
+            "timeout_restart_count": {
+              "mean": 0.2334,
+              "std": 0.9107,
+              "p50": 0.0,
+              "p95": 2.0,
+              "p99": 5.0,
+              "max": 7.0
+            },
+            "error_rate": {
+              "mean": 0.2701,
+              "std": 0.2548,
+              "p50": 0.3333,
+              "p95": 1.0,
+              "p99": 1.0,
+              "max": 1.0
+            }
+          },
+          "latency_ms": null
+        }
+      },
+      "top_error_templates": [
+        {
+          "template_id": "T0002",
+          "template": "mod_jk child workerEnv in error state <NUM>",
+          "count": 539,
+          "share_of_errors": 0.9059
+        },
+        {
+          "template_id": "T0004",
+          "template": "[client <IP>] Directory index forbidden by rule: /var/www/html/",
+          "count": 32,
+          "share_of_errors": 0.0538
+        },
+        {
+          "template_id": "T0005",
+          "template": "jk2_init() Can't find child <NUM> in scoreboard",
+          "count": 12,
+          "share_of_errors": 0.0202
+        },
+        {
+          "template_id": "T0006",
+          "template": "mod_jk child init <NUM> <NUM>",
+          "count": 12,
+          "share_of_errors": 0.0202
+        }
+      ]
+    }
+  }
+}
